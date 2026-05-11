@@ -3,6 +3,6 @@
 azure-functions
 datetime
 regex
-requests~=2.25.1
+requests~=2.33.1
 msal~=1.9.0
 pytz
